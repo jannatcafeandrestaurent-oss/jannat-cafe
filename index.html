@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jannat Cafe & Restaurant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: #3a1f0f;
+      background: #fff8f0;
+    }
+    header {
+      background: linear-gradient(rgba(139,0,0,0.6), rgba(212,175,55,0.6)), url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+      color: #fff;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    nav {
+      background: linear-gradient(90deg, #8B0000, #D4AF37);
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      border: 1px solid #D4AF37;
+      padding: 1.5rem;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    footer {
+      background: linear-gradient(90deg, #8B0000, #D4AF37);
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 14px 18px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .reviews {
+      background: #fff;
+      border-left: 6px solid #D4AF37;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      border-radius: 8px;
+    }
+</style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+<a class="whatsapp-btn" href="https://wa.me/918176821301" target="_blank">💬 Order on WhatsApp</a>
+
+  <header>
+    <div>
+      <h1>Jannat Cafe & Restaurant</h1>
+      <p>Indian • Chinese • Continental • A Taste of Heaven</p>
+      <a href="tel:+918176821301" style="display:inline-block;margin-top:1rem;padding:0.8rem 1.5rem;background:#D4AF37;color:#8B0000;font-weight:bold;border-radius:30px;text-decoration:none;">📞 Order Now</a>
+    </div>
+      <div class="card">
+        <h3>Chilli Paneer</h3>
+        <p>Marinated paneer cubes grilled to perfection with spices.</p>
+        <strong>₹260</strong>
+      </div>
+      <div class="card">
+        <h3>Veg Hakka Noodles</h3>
+        <p>Fragrant basmati rice cooked with mixed vegetables and aromatic spices.</p>
+        <strong>₹280</strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Food Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1604908177522-4324b87e7c49" alt="Indian Food">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Chinese Food">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" alt="Continental Food">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e" alt="Restaurant Dish">
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="reviews">⭐ ⭐ ⭐ ⭐ ⭐<br>“Amazing taste and great service. Best cafe in Prayagraj!”</div>
+    <div class="reviews">⭐ ⭐ ⭐ ⭐ ⭐<br>“Loved the Butter Chicken and Chinese dishes. Highly recommended.”</div>
+    <div class="reviews">⭐ ⭐ ⭐ ⭐ ⭐<br>“Clean place, friendly staff, and delicious food.”</div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Prayagraj, Uttar Pradesh, India</p>
+    <p><strong>Phone:</strong> +91 8176821301</p>
+    <p><strong>Email:</strong> jannatcafe@gmail.com</p>
+    <div style="margin-top:2rem;">
+      <iframe src="https://www.google.com/maps?q=Prayagraj%20Uttar%20Pradesh%20India&output=embed" width="100%" height="300" style="border:0;border-radius:12px;" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Jannat Cafe & Restaurant. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
